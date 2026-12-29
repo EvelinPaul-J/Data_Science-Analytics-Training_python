@@ -30,4 +30,6 @@ This repository is being updated throughout the training program with daily Pyth
 - **Practice Day 5 – Python Exercises**
 - **Practice Day 6 – Python Exercises**
 - **Practice Day 7 – Python Exercises**
+- **Practice Day 8 – Python Exercises**
+- **Practice Day 9 – Python Exercises**
 - **Practice – Python Exercises**
